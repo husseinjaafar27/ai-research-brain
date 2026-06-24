@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        @apply bg-gray-50 text-gray-900 antialiased;
+        font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+        @apply bg-transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        @apply bg-gray-200 rounded-full;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        @apply bg-gray-300;
+    }
+}
+
+@layer components {
+    .technique-badge {
+        @apply inline-flex items-center gap-1 px-2 py-0.5 rounded text-xs font-medium;
+    }
+
+    /* Technique color coding — consistent across app */
+    .badge-hybrid {
+        @apply bg-violet-100 text-violet-700;
+    }
+
+    .badge-hyde {
+        @apply bg-sky-100 text-sky-700;
+    }
+
+    .badge-rerank {
+        @apply bg-orange-100 text-orange-700;
+    }
+
+    .badge-graph {
+        @apply bg-rose-100 text-rose-700;
+    }
+
+    .badge-agentic {
+        @apply bg-emerald-100 text-emerald-700;
+    }
+
+    .badge-multiquery {
+        @apply bg-amber-100 text-amber-700;
+    }
+}
